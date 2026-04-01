@@ -1,0 +1,25 @@
+{
+	"servers": {
+		"ado": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@azure-devops/mcp",
+				"SESA532628"
+			]
+		},
+		"aha": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"aha-mcp@latest"
+			],
+			"env": {
+				"AHA_API_TOKEN": "f1Brga0gDlbHPuJk-AEXLSI10TRdd0za4AaVK5KsCYs",
+				"AHA_DOMAIN": "https://my-company19.use3.aha.io"
+			}
+		}
+	}
+} 

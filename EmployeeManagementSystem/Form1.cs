@@ -16,6 +16,7 @@ namespace EmployeeManagementSystem
             InitializeComponent();
         }
 
+        // Added event handlers for the buttons and checkbox
         private void exit_Click(object sender, EventArgs e)
         {
             Application.Exit();
@@ -68,7 +69,7 @@ namespace EmployeeManagementSystem
                             }
                             else
                             {
-                               MessageBox.Show("Incorrect Username or Password!", "Error Message", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                                MessageBox.Show("Incorrect Username or Password!", "Error Message", MessageBoxButtons.OK, MessageBoxIcon.Error);
                             }
                         }
                     }
